@@ -1,0 +1,61 @@
+{
+  "version": "v20261129_101911",
+  "trained_at": "2026-11-29T10:19:11.027424+00:00",
+  "dataset_records": 4000,
+  "train_records": 3200,
+  "test_records": 800,
+  "features": [
+    "study_hours",
+    "attendance",
+    "previous_gpa",
+    "core_course_grades",
+    "class_participation"
+  ],
+  "best_algorithm": "Linear Regression",
+  "best_accuracy_pct": 98.96,
+  "best_r2": 0.9852,
+  "models": [
+    {
+      "algorithm": "Linear Regression",
+      "mae": 0.0417,
+      "rmse": 0.0658,
+      "r2": 0.9852,
+      "accuracy_pct": 98.96
+    },
+    {
+      "algorithm": "Neural Network (MLP)",
+      "mae": 0.0438,
+      "rmse": 0.0672,
+      "r2": 0.9845,
+      "accuracy_pct": 98.9
+    },
+    {
+      "algorithm": "Support Vector Machine (SVM)",
+      "mae": 0.0398,
+      "rmse": 0.0691,
+      "r2": 0.9836,
+      "accuracy_pct": 99.0
+    },
+    {
+      "algorithm": "Random Forest",
+      "mae": 0.0558,
+      "rmse": 0.0792,
+      "r2": 0.9785,
+      "accuracy_pct": 98.6
+    },
+    {
+      "algorithm": "XGBoost",
+      "mae": 0.0588,
+      "rmse": 0.0807,
+      "r2": 0.9777,
+      "accuracy_pct": 98.53
+    },
+    {
+      "algorithm": "Decision Tree",
+      "mae": 0.1045,
+      "rmse": 0.1333,
+      "r2": 0.939,
+      "accuracy_pct": 97.39
+    }
+  ]
+}
